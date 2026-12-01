@@ -1,0 +1,135 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [5 0 R 7 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4442 >>
+stream
+0.060 0.120 0.220 rg 0 721 595 121 re f
+0.000 0.440 0.400 rg 0 717 595 4 re f
+BT /B 10 Tf 0.580 0.880 0.840 rg 1 0 0 1 40 811 Tm (SRI VASAVI ENGINEERING COLLEGE  /  B.TECH VI SEMESTER) Tj ET
+BT /B 25 Tf 1.000 1.000 1.000 rg 1 0 0 1 40 776 Tm (DSP exam preparation guide) Tj ET
+BT /R 11 Tf 1.000 1.000 1.000 rg 1 0 0 1 40 744 Tm (V23ECT17  |  ECE, ECT & EEE  |  What to study in each unit) Tj ET
+0.840 0.890 0.920 rg 40 46 515 1 re f
+BT /B 9 Tf 0.250 0.330 0.430 rg 1 0 0 1 40 25 Tm (DIGITAL SIGNAL PROCESSING  /  V23ECT17) Tj ET
+BT /B 9 Tf 0.000 0.440 0.400 rg 1 0 0 1 516 25 Tm (1 / 2) Tj ET
+BT /B 14 Tf 0.000 0.440 0.400 rg 1 0 0 1 40 691 Tm (Put extra problem-solving time into Units III and IV.) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 40 671 Tm (FFT, cascade realization, and decimation or interpolation appeared in all nine older papers,) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 40 656 Tm (including OR choices. Use those patterns to guide practice across all five current units.) Tj ET
+0.930 0.960 0.970 rg 40 599 515 29 re f
+BT /B 10 Tf 0.000 0.440 0.400 rg 1 0 0 1 51 609 Tm (UNIT I) Tj ET
+BT /B 13 Tf 0.110 0.180 0.280 rg 1 0 0 1 105 609 Tm (Signals, systems and frequency response) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 581 Tm (Focus on signal classification, linearity, time invariance, causality and stability.) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 566 Tm (Connect impulse response, linear convolution, difference equations and frequency) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 551 Tm (response. Review discrete-time Fourier transform \(DTFT\) properties.) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 531 Tm (Practise: Classify given systems with reasons. Solve a short convolution and find H\(e^jw\)) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 516 Tm (from a difference equation.) Tj ET
+0.930 0.960 0.970 rg 40 462 515 29 re f
+BT /B 10 Tf 0.000 0.440 0.400 rg 1 0 0 1 51 472 Tm (UNIT II) Tj ET
+BT /B 13 Tf 0.110 0.180 0.280 rg 1 0 0 1 105 472 Tm (DFT and Z-transform review) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 444 Tm (Prioritize short DFT and IDFT calculations, circular shift, time reversal, conjugate) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 429 Tm (symmetry and the use of DFT for frequency analysis. Check when zero padding is needed for) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 414 Tm (linear convolution.) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 394 Tm (Practise: Compute a 4-point DFT and use symmetry to check it. The syllabus marks the) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 379 Tm (entire Z-transform topic as review. Refresh ROC, inverse transforms and H\(z\) for later) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 364 Tm (units.) Tj ET
+0.930 0.960 0.970 rg 40 310 515 29 re f
+BT /B 10 Tf 0.000 0.440 0.400 rg 1 0 0 1 51 320 Tm (UNIT III) Tj ET
+BT /B 13 Tf 0.110 0.180 0.280 rg 1 0 0 1 105 320 Tm (FFT and filter structures) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 292 Tm (Work radix-2 DIT and DIF butterflies, bit reversal and output order. Practise IIR direct,) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 277 Tm (transposed, cascade and parallel forms, plus FIR direct, cascade and linear-phase) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 262 Tm (structures.) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 242 Tm (Practise: Solve an 8-point DFT by both FFT methods. Convert a difference equation to) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 227 Tm (H\(z\), then draw and label the requested realization.) Tj ET
+0.930 0.960 0.970 rg 40 173 515 29 re f
+BT /B 10 Tf 0.000 0.440 0.400 rg 1 0 0 1 51 183 Tm (UNIT IV) Tj ET
+BT /B 13 Tf 0.110 0.180 0.280 rg 1 0 0 1 105 183 Tm (IIR and FIR filter design) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 155 Tm (Work impulse invariance and bilinear transformation, including prewarping when needed.) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 140 Tm (Cover approximation of derivatives and analog/digital frequency transformations. Study) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 125 Tm (symmetric and antisymmetric FIR responses.) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 105 Tm (Practise: Take one IIR filter from specifications to H\(z\). Design one linear-phase FIR) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 90 Tm (with a window and another by frequency sampling.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4177 >>
+stream
+0.060 0.120 0.220 rg 0 721 595 121 re f
+0.000 0.440 0.400 rg 0 717 595 4 re f
+BT /B 10 Tf 0.580 0.880 0.840 rg 1 0 0 1 40 811 Tm (SRI VASAVI ENGINEERING COLLEGE  /  B.TECH VI SEMESTER) Tj ET
+BT /B 25 Tf 1.000 1.000 1.000 rg 1 0 0 1 40 776 Tm (Turn topics into exam practice) Tj ET
+BT /R 11 Tf 1.000 1.000 1.000 rg 1 0 0 1 40 744 Tm (Unit V, a practice checklist and past-paper starting points) Tj ET
+0.840 0.890 0.920 rg 40 46 515 1 re f
+BT /B 9 Tf 0.250 0.330 0.430 rg 1 0 0 1 40 25 Tm (DIGITAL SIGNAL PROCESSING  /  V23ECT17) Tj ET
+BT /B 9 Tf 0.000 0.440 0.400 rg 1 0 0 1 516 25 Tm (2 / 2) Tj ET
+0.930 0.960 0.970 rg 40 668 515 29 re f
+BT /B 10 Tf 0.000 0.440 0.400 rg 1 0 0 1 51 678 Tm (UNIT V) Tj ET
+BT /B 13 Tf 0.110 0.180 0.280 rg 1 0 0 1 105 678 Tm (Multirate DSP and TMS320C5X) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 650 Tm (Study decimation, interpolation, spectral changes, anti-aliasing and anti-imaging) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 635 Tm (filters, and rational sampling-rate conversion. Cover speech sub-band coding and the) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 620 Tm (TMS320C5X architecture.) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 600 Tm (Practise: Sketch signals before and after a rate change. Draw a sample-rate converter and) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 51 585 Tm (explain its filter placement. Label the main blocks of the TMS320C5X.) Tj ET
+BT /B 16 Tf 0.110 0.180 0.280 rg 1 0 0 1 40 547 Tm (A practice sequence for all five units) Tj ET
+BT /B 13 Tf 0.000 0.440 0.400 rg 1 0 0 1 40 521 Tm (1. Secure the short questions.) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 40 502 Tm (Start with system checks, a 4-point DFT, FIR versus IIR, and a simple upsampling sketch.) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 40 487 Tm (Give the definition, calculation or labelled diagram that supports each answer.) Tj ET
+BT /B 13 Tf 0.000 0.440 0.400 rg 1 0 0 1 40 459 Tm (2. Work the multi-step questions on paper.) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 40 440 Tm (Show each FFT stage and the final bin order. In realization problems, label delays and) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 40 425 Tm (feedback signs. In filter design, write the specifications, method, intermediate steps and) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 40 410 Tm (final H\(z\) or h[n].) Tj ET
+BT /B 13 Tf 0.000 0.440 0.400 rg 1 0 0 1 40 382 Tm (3. Rehearse the exam choice.) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 40 363 Tm (Attempt both parts of one past A or B option in a timed sitting. Mark where you lost time or) Tj ET
+BT /R 11 Tf 0.110 0.180 0.280 rg 1 0 0 1 40 348 Tm (made errors, then redo that step without notes.) Tj ET
+BT /B 16 Tf 0.110 0.180 0.280 rg 1 0 0 1 40 316 Tm (Past-paper problems to start with) Tj ET
+0.930 0.960 0.970 rg 40 287 515 19 re f
+BT /B 10 Tf 0.110 0.180 0.280 rg 1 0 0 1 49 293 Tm (Short DFT) Tj ET
+BT /R 10 Tf 0.110 0.180 0.280 rg 1 0 0 1 273 293 Tm (Dec 2024, Q1B\(ii\)) Tj ET
+0.930 0.960 0.970 rg 40 265 515 19 re f
+BT /B 10 Tf 0.110 0.180 0.280 rg 1 0 0 1 49 271 Tm (Same sequence, DIT and DIF) Tj ET
+BT /R 10 Tf 0.110 0.180 0.280 rg 1 0 0 1 273 271 Tm (Apr 2025, Q2A\(ii\)  /  May 2025, Q2B\(ii\)) Tj ET
+0.930 0.960 0.970 rg 40 243 515 19 re f
+BT /B 10 Tf 0.110 0.180 0.280 rg 1 0 0 1 49 249 Tm (Cascade and parallel realization) Tj ET
+BT /R 10 Tf 0.110 0.180 0.280 rg 1 0 0 1 273 249 Tm (Dec 2024, Q3B\(i\)) Tj ET
+0.930 0.960 0.970 rg 40 221 515 19 re f
+BT /B 10 Tf 0.110 0.180 0.280 rg 1 0 0 1 49 227 Tm (IIR and frequency-sampling FIR) Tj ET
+BT /R 10 Tf 0.110 0.180 0.280 rg 1 0 0 1 273 227 Tm (May 2025, Q4A\(ii\) and Q4B\(ii\)) Tj ET
+0.930 0.960 0.970 rg 40 199 515 19 re f
+BT /B 10 Tf 0.110 0.180 0.280 rg 1 0 0 1 49 205 Tm (Downsampling spectrum) Tj ET
+BT /R 10 Tf 0.110 0.180 0.280 rg 1 0 0 1 273 205 Tm (Apr 2025, Q5A\(ii\)) Tj ET
+BT /R 10 Tf 0.110 0.180 0.280 rg 1 0 0 1 40 176 Tm (Basis: V23ECT17 syllabus and nine Sri Vasavi past papers \(2021-2025\) under V18ECT16 and V20ECT15. Use) Tj ET
+BT /R 10 Tf 0.110 0.180 0.280 rg 1 0 0 1 40 161 Tm (the current syllabus for coverage and the older papers for practice.) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000460 00000 n 
+0000004954 00000 n 
+0000005088 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+9317
+%%EOF
